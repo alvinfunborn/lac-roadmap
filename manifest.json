@@ -1,10 +1,11 @@
 {
   "id": "lac-roadmap",
   "name": "LaC.Roadmap",
-  "version": "1.4.11",
+  "version": "1.4.12",
   "minAppVersion": "1.7.2",
   "description": "Plan and record trips as structured data with map views, days grouping, and routes.",
   "author": "alvinfunborn",
   "authorUrl": "https://github.com/alvinfunborn",
+  "fundingUrl": "https://ko-fi.com/alvinfunborn",
   "isDesktopOnly": false
 }

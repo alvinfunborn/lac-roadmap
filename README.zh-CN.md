@@ -2,6 +2,8 @@
 
 [English](README.md) | 简体中文
 
+如果 LaC.Roadmap 帮你规划或记录了旅程，欢迎[通过 Ko-fi 支持项目维护](https://ko-fi.com/alvinfunborn)。
+
 Life as Code - Roadmap 是一个 Obsidian 旅行路线规划 / 记录插件。行程以 TOML 形式存放在 Markdown 中——不依赖数据库、不引入私有格式、文件本身就完全可读可改。视图把这些 TOML 渲染为田野日志风格的纵向时间线，配地图、按日分组、路线段、热力图。
 
 <p align="center">

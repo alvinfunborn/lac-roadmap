@@ -2,6 +2,8 @@
 
 English | [简体中文](README.zh-CN.md)
 
+If LaC.Roadmap helps you plan or document your trips, you can [support its maintenance on Ko-fi](https://ko-fi.com/alvinfunborn).
+
 Life as Code - Roadmap is a travel planning and journaling plugin for Obsidian. Trips are stored as TOML inside Markdown — no database, no proprietary format, fully readable and editable on their own. Render them as a journal-style timeline with maps, day grouping, route segments, and a heatmap.
 
 <p align="center">
