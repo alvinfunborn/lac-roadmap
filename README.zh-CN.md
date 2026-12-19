@@ -134,6 +134,10 @@ LaC/Roadmap/
 - **Google Maps API Key（谷歌地图 Key）**：选用 Google 时必填。在 [Google Cloud Console](https://console.cloud.google.com/) 申请并开通 Maps JavaScript API、Places API、Directions API、Geocoding API。
 - **Language（语言）**：自动 / 中文 / English。
 
+## 同一作者的工具
+
+- **[LaC.CostSet](https://github.com/alvinfunborn/lac-costset/blob/main/README.zh-CN.md?utm_source=lac-roadmap&utm_medium=readme&utm_campaign=related)** — 在 Obsidian 里记下手边的物品，算算每天花了多少钱。
+
 ## 安装方法
 
 

@@ -64,6 +64,7 @@ const dict: Dict = {
   'map.disabled': { zh: '地图未启用或缺少 API Key', en: 'Map disabled or API key missing' },
 
   // Settings
+  'settings.related': { zh: '在 Obsidian 里记下手边的物品，算算每天花了多少钱。', en: 'Track what you own and its cost per day in Obsidian.' },
   'settings.description': { zh: 'LaC.Roadmap - 旅行路线规划与记录', en: 'LaC.Roadmap - Travel route planning and journaling' },
   'settings.tomlDescription': {
     zh: '根文件 TOML 需包含 type="root" 与 renders=["roadmapset"]',

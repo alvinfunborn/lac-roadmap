@@ -131,5 +131,12 @@ start_time = "2025-10-04 15:00"`;
             await this.plugin.saveSettings();
           }));
     }
+
+    const related = containerEl.createEl('p', { cls: 'setting-item-description' });
+    related.createEl('a', {
+      text: 'LaC.CostSet ↗',
+      attr: { href: 'https://github.com/alvinfunborn/lac-costset?utm_source=lac-roadmap&utm_medium=app&utm_campaign=related', target: '_blank', rel: 'noopener noreferrer' },
+    });
+    related.appendText(' · ' + t('settings.related'));
   }
 }

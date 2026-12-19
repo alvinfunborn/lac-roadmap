@@ -134,6 +134,10 @@ LaC/Roadmap/
 - **Google Maps API Key**: required when Google Maps is selected. Get one from [Google Cloud Console](https://console.cloud.google.com/) and enable Maps JavaScript API, Places API, Directions API, and Geocoding API.
 - **Language**: Auto / 中文 / English.
 
+## Related tools
+
+- **[LaC.CostSet](https://github.com/alvinfunborn/lac-costset?utm_source=lac-roadmap&utm_medium=readme&utm_campaign=related)** — Track what you own and its cost per day in Obsidian.
+
 ## Installation
 
 > This plugin does not go through the Obsidian Community Plugin review.
